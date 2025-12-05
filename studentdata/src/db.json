@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": "2",
+      "name": "Khanam",
+      "place": "Mysore",
+      "phone": "9876543231"
+    },
+    {
+      "id": "15",
+      "name": "Siya",
+      "place": "Gujarat",
+      "phone": "9878767521"
+    },
+    {
+      "id": "56",
+      "name": "Sanjay",
+      "place": "Mysore",
+      "phone": "9786767641"
+    },
+    {
+      "id": "1231231",
+      "name": "Juan",
+      "place": "Laguna",
+      "phone": "0923389230"
+    }
+  ]
+}
